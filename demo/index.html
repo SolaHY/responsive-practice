@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>レスポンシブWebデザイン - 完成版</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- header要素 -->
+    <header>
+        <h1>📱 レスポンシブWebデザイン</h1>
+        <p>ブラウザの幅を変えて動作を確認してください！</p>
+    </header>
+
+    <!-- nav要素 -->
+    <nav>
+        <ul>
+            <li><a href="#flexbox">Flexbox</a></li>
+            <li><a href="#grid">Grid</a></li>
+            <li><a href="#images">レスポンシブ画像</a></li>
+            <li><a href="#cards">カードレイアウト</a></li>
+        </ul>
+    </nav>
+
+    <!-- main要素 -->
+    <main>
+        <div class="device-info">
+            📐 現在の表示モード
+        </div>
+
+        <!-- Flexboxセクション -->
+        <section id="flexbox">
+            <h2>🔄 Flexboxレイアウト</h2>
+            <p>モバイル: 縦並び → タブレット: 2列 → デスクトップ: 3列</p>
+            <div class="flex-container">
+                <div class="flex-item">
+                    <h3>柔軟性</h3>
+                    <p>画面サイズに応じて自動的にレイアウトが変わります</p>
+                </div>
+                <div class="flex-item">
+                    <h3>簡単</h3>
+                    <p>display: flexで簡単に実装できます</p>
+                </div>
+                <div class="flex-item">
+                    <h3>モダン</h3>
+                    <p>現代的なWebデザインの基本です</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CSS Gridセクション -->
+        <section id="grid">
+            <h2>🎯 CSS Gridレイアウト</h2>
+            <p>モバイル: 1列 → タブレット: 2列 → デスクトップ: 4列</p>
+            <div class="grid-container">
+                <div class="grid-item">Grid 1</div>
+                <div class="grid-item">Grid 2</div>
+                <div class="grid-item">Grid 3</div>
+                <div class="grid-item">Grid 4</div>
+            </div>
+        </section>
+
+        <!-- レスポンシブ画像セクション -->
+        <section id="images" class="image-section">
+            <h2>🖼️ レスポンシブ画像</h2>
+            <p>max-width: 100%とheight: autoで画像が親要素に収まります</p>
+            <div style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); 
+                        max-width: 100%; height: 300px; border-radius: 8px;
+                        display: flex; align-items: center; justify-content: center;
+                        font-size: 2rem; color: white;">
+                📷 レスポンシブ画像のデモ
+            </div>
+        </section>
+
+        <!-- カードレイアウトセクション -->
+        <section id="cards">
+            <h2>🎴 カード型レイアウト</h2>
+            <p>モバイル: 1列 → タブレット: 2列 → デスクトップ: 3列</p>
+            <div class="card-container">
+                <article class="card">
+                    <div class="card-image">🌟</div>
+                    <div class="card-content">
+                        <h3>カード1</h3>
+                        <p>モダンなカードデザインは多くのWebサイトで採用されています。</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image">🚀</div>
+                    <div class="card-content">
+                        <h3>カード2</h3>
+                        <p>Gridレイアウトを使って簡単に実装できます。</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-image">💡</div>
+                    <div class="card-content">
+                        <h3>カード3</h3>
+                        <p>ホバーエフェクトで視覚的なフィードバックを提供します。</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer要素 -->
+    <footer>
+        <p>&copy; 2025 レスポンシブWebデザイン講座</p>
+        <p>モバイルファーストアプローチで構築</p>
+    </footer>
+</body>
+</html>
